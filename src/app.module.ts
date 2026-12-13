@@ -22,6 +22,7 @@ import { SocialModule } from './social/social.module';
 import { SocailEventsModule } from './websocket/social/socialEvents.module';
 import { UserPushNotification } from './pushNotifications/entities/UserPushNotification';
 import { PushNotificationsModule } from './pushNotifications/pushNotifications.module';
+import { StorageModule } from './storage/storage.module';
 
 @Module({
   controllers: [AppController],
@@ -58,7 +59,8 @@ import { PushNotificationsModule } from './pushNotifications/pushNotifications.m
     AuthModule,
     SocialModule,
     SocailEventsModule,
-    PushNotificationsModule
+    PushNotificationsModule,
+    StorageModule
   ],
 })
 export class AppModule {}
